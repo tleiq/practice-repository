@@ -1,0 +1,32 @@
+body {
+  font-family: garamond, serif;
+  background-color:darkslategray;
+  font-size: 16px;
+  margin: 2rem;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #ebffff;
+  text-align: left;
+}
+
+h2 {
+  font-size: 1.8em;
+  color: #8eb9b9;
+  margin-top: 0.8rem;
+}
+
+p {
+  font-size: 1em;
+  color: #8eb9b9;
+  line-height: 1.25;
+  margin-top: 0.8rem;
+}
+
+ul {
+  list-style-type: square;
+  margin-left: 1rem;
+  color: #8eb9b9;
+}
