@@ -2,27 +2,35 @@ body {
   font-family: garamond, serif;
   background-color:darkslategray;
   font-size: 16px;
-  margin: 2rem;
-  padding: 1rem;
+  margin: 3rem;
+  padding-left: 1rem;
 }
 
 h1 {
-  font-size: 2.5em;
-  color: #ebffff;
+  font-size: 3em;
+  color: #ffffff;
   text-align: left;
+  margin-bottom: 0.1rem;
 }
 
 h2 {
-  font-size: 1.8em;
-  color: #8eb9b9;
-  margin-top: 0.8rem;
+  font-size: 2.5rem;
+  color: #ffffff;
+  line-height: 0.8;
+  margin-bottom: 0.1rem;
+}
+
+h3 {
+  font-size: 1.8rem;
+  color: #e2d7be;
+  line-height: 0.1;
 }
 
 p {
-  font-size: 1em;
+  font-size: 1rem;
+  line-height: 1.5;
   color: #8eb9b9;
-  line-height: 1.25;
-  margin-top: 0.8rem;
+  margin-top: 2rem;
 }
 
 ul {
