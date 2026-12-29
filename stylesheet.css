@@ -34,8 +34,28 @@ p {
 }
 
 ul {
-  list-style-image: url("unchecked.svg");
-  margin-left: 0.5rem;
-  line-height: 2;
+  list-style: none;
+  padding-left: 0;
+  line-height: 1.5;
+}
+
+li {
+  position: relative;
+  font-size: 1.2rem;
   color: #8eb9b9;
+  padding-left: 2rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.4em;
+  width: 0.9em;
+  height: 0.9em;
+  background-image: url("visual-assets/unchecked.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
 }
