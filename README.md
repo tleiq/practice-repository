@@ -1,2 +1,2 @@
 # practice-repository
-Practice for GitHub usage
+Practice site for Webdev skills
