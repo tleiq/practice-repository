@@ -1,6 +1,6 @@
 body {
   font-family: garamond, serif;
-  background-color:darkslategray;
+  background-color:#2f4f4f;
   font-size: 16px;
   margin: 3rem;
   padding-left: 1rem;
@@ -34,7 +34,8 @@ p {
 }
 
 ul {
-  list-style-type: square;
-  margin-left: 1rem;
+  list-style-image: url("unchecked.svg");
+  margin-left: 0.5rem;
+  line-height: 2;
   color: #8eb9b9;
 }
