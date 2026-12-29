@@ -1,2 +1,2 @@
 # practice-repository
-Practice for Webdev skills
+Practice site for Webdev skills
