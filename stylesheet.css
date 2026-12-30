@@ -22,7 +22,7 @@ h2 {
 
 h3 {
   font-size: 1.8rem;
-  color: #e2d7be;
+  color: #C1BCB3;
   line-height: 0.1;
 }
 
@@ -39,7 +39,7 @@ ul {
   line-height: 1.5;
 }
 
-li {
+#checklist li {
   position: relative;
   font-size: 1.2rem;
   color: #8eb9b9;
@@ -48,7 +48,12 @@ li {
   cursor: pointer;
 }
 
-li::before {
+#checklist li.checked {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+#checklist li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -58,4 +63,8 @@ li::before {
   background-image: url("visual-assets/unchecked.svg");
   background-size: contain;
   background-repeat: no-repeat;
+}
+
+#checklist li.checked::before {
+  background-image: url("visual-assets/checked.svg");
 }
